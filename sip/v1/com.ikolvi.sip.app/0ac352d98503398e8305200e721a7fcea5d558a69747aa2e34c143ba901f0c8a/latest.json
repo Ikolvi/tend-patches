@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "release_hash": "0ac352d98503398e8305200e721a7fcea5d558a69747aa2e34c143ba901f0c8a",
+  "patch_number": 1,
+  "patch_hash": "4f6ca9cc17f54ebb7bd2e735681036079e5e0514060c34a55757d57eab12684a",
+  "diff_hash": "b97cbde7548aff105b0acec1f4597abab3a849aa405c287c59a899a8dbc5fe36",
+  "diff_size": 45138,
+  "link_map": {
+    "hash": "31c33b380e0d02e699c849a74efd937de5d85f8f393b7a6f54b5d1e38f2af98d",
+    "size": 97
+  },
+  "signature": "578d448df82e067f04f209b64efdc06ec1c8c34b8eeffb7a4c12c09c822d2d2221cbf3d09dc3f704fa70c3229fc10d2134273c8c6e30251214e701433c60b802",
+  "license_signature": "00e4f4c6f6cd4b08ec6c8d9fc2165070dd1bb5e3c30878e90a5fe70980695b6444002554144be2e7e6dedb7d76bef23c1c83fbe9407f976959bc9e555c2fab0e"
+}
