@@ -1,0 +1,9 @@
+{
+  "app_id": "com.ikolvi.tend.app",
+  "release_hash": "79a77fc4476f9060a41a7d66ad4eb253b9fe4500019342185b723ec51adb911b",
+  "seq": 1797845177,
+  "patch": 1,
+  "withdrawn": [],
+  "at": 1797845177,
+  "signature": "1bd51579b19dd4da2ee73b19c3eb26db680af5126ea1e04763d84ba60312590fe2f9678c4155da7619bac6d9b68406a9766d6b0f44187d39f26a914cb50d330f"
+}
