@@ -1,0 +1,9 @@
+{
+  "app_id": "com.ikolvi.sip.app",
+  "release_hash": "d5e1e69513dabb2a88ebb163077691fbd5e94962a3c74a5e78426484414c25e3",
+  "seq": 1797842560,
+  "patch": 1,
+  "withdrawn": [],
+  "at": 1797842560,
+  "signature": "ef11010c06203119dd8393ad88e912ea6dd3621ba7203e80965587e0cc89fab905e8235ea44d863bd4ff68d42a4eb534632a9ac6c0721779ee693ad749916405"
+}
