@@ -1,0 +1,9 @@
+{
+  "app_id": "com.ikolvi.pocket.app",
+  "release_hash": "2248f0ea3835f2873579eb9b23e8094c7bb26f0514e0367a24a2c4260ef7e5c0",
+  "seq": 1797835736,
+  "patch": 2,
+  "withdrawn": [],
+  "at": 1797835736,
+  "signature": "ecaab9a43b8233752dcde6f3d7c639592180a3014c34c8b850423b6940c7f2ba6e91167e2d0fd043c5542c69bad5eaab5ba00ad5a54db52dacc299c2cc97a501"
+}
