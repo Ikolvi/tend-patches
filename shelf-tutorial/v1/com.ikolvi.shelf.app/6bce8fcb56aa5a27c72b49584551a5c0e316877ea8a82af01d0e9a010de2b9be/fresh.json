@@ -1,0 +1,9 @@
+{
+  "app_id": "com.ikolvi.shelf.app",
+  "release_hash": "6bce8fcb56aa5a27c72b49584551a5c0e316877ea8a82af01d0e9a010de2b9be",
+  "seq": 1797840848,
+  "patch": 2,
+  "withdrawn": [],
+  "at": 1797840848,
+  "signature": "4ec95b3f546b080d62c4b2dafc34369ec3e8b4d02c990da673a35ef8c4131038b28b3ef865b836c90f7c33998e3987f9f10b4026dc0c3a412dc3142babcafe0b"
+}
